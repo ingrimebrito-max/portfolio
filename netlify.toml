@@ -1,0 +1,21 @@
+# Netlify: site estático, sem build. A pasta publicada é esta mesma.
+[build]
+  publish = "."
+
+# Cache longo para imagens, vídeos e ícones; HTML, CSS e JS sempre atualizados
+[[headers]]
+  for = "/*.html"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
+[[headers]]
+  for = "/img/*"
+  [headers.values]
+    Cache-Control = "public, max-age=2592000"
+[[headers]]
+  for = "/video/*"
+  [headers.values]
+    Cache-Control = "public, max-age=2592000"
+[[headers]]
+  for = "/projetos/*"
+  [headers.values]
+    Cache-Control = "public, max-age=86400"

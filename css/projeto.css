@@ -1,0 +1,21 @@
+/*
+  Base comum das páginas de projeto.
+  Cada projeto mantém a própria identidade (fontes e cores do cliente);
+  aqui fica só o que é igual em todas.
+*/
+/* <picture> só escolhe WebP/JPG; não cria caixa extra no layout */
+picture{display:contents}
+picture>source{display:none}
+
+/* Link "Voltar ao portfólio" — aparece só quando a página é aberta direto
+   (dentro do portfólio quem faz isso é o botão do próprio site) */
+.volta-portfolio{position:sticky;top:0;z-index:1000;display:flex;align-items:center;gap:10px;min-height:52px;
+  margin-inline:calc(-1 * var(--gut, 0px));padding:8px clamp(16px,4vw,56px);background:#F8F8F8;border-bottom:1px solid #EAEAEA;
+  font:500 15px/1.2 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;color:#30302F;text-decoration:none}
+.volta-portfolio:hover{color:#30302F;text-decoration:underline;text-decoration-color:#FBCA34;text-decoration-thickness:2px;text-underline-offset:5px}
+.volta-portfolio:focus-visible{outline:2px solid #30302F;outline-offset:-4px}
+
+/* Movimento reduzido: sem animações pesadas */
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-delay:0s!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+}

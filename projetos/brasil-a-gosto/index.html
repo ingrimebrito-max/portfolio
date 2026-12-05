@@ -1,0 +1,260 @@
+<!doctype html><html lang="pt-BR"><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#30302F}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Brasil a Gosto · Ipê-amarelo</title>
+<meta name="description" content="Conceito visual do restaurante Brasil a Gosto, da chef Ana Luiza Trajano. Criei a ilustração digital do ipê-amarelo; dela nasceram os padrões, a fachada e as peças da casa.">
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="../../img/logo/apple-touch-icon.png">
+<link rel="stylesheet" href="../../css/projeto.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap">
+<style>
+/* Layout: portfólio em rolagem — texto à esquerda, imagem à direita, faixas vinho e ipê em tela cheia. Visual único (claro), cores da identidade. */
+:root{
+  color-scheme:light;
+  --bg:#F2EFEC; --surface:#FBF9F7; --ink:#3E0C17; --muted:#6A5358; --line:#E2D8D4;
+  --vinho:#5E1424; --ipe:#F7C325; --laranja:#EE8A1E; --on-dark:#F6E9E1;
+  --display:"Bricolage Grotesque","Instrument Sans",system-ui,sans-serif;
+  --sans:"Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --gut:clamp(16px,4vw,48px);
+}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.65 var(--sans);-webkit-font-smoothing:antialiased;padding-inline:var(--gut);margin:0}
+.wrap{max-width:1180px;margin-inline:auto}
+img{display:block;max-width:100%;height:auto}
+h1,h2{font-family:var(--display);font-weight:700;line-height:1.02;letter-spacing:-.025em;text-wrap:balance;margin:0}
+p{margin:0}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+
+.top{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;padding-block:22px;border-bottom:1px solid var(--line)}
+.brand{font-family:var(--display);font-weight:800;font-size:clamp(20px,2.4vw,26px);letter-spacing:-.01em}
+.brand span{color:var(--muted);font-weight:500}
+.tag{font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;background:var(--ipe);color:var(--ink);padding:7px 14px;border-radius:999px}
+
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(24px,5vw,72px);align-items:center;padding-block:clamp(32px,6vw,72px)}
+.hero > div{display:flex;flex-direction:column;gap:22px;min-width:0}
+.hero h1{font-size:clamp(44px,6.6vw,92px)}
+.hero h1 em{font-style:normal;color:var(--vinho);background:linear-gradient(transparent 62%,var(--ipe) 62%);padding-inline:.04em}
+.hero p.lead{max-width:44ch;font-size:18px}
+.hero figure{margin:0}
+.hero figure img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:2px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font-size:13px;font-weight:500;padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:var(--surface)}
+
+.bleed{margin-inline:calc(-1*var(--gut))}
+.bleed img{width:100%;height:clamp(260px,52vw,640px);object-fit:cover}
+
+section{padding-block:clamp(48px,7vw,96px);border-top:1px solid var(--line)}
+.bleed + section,.band + section{border-top:0}
+.head{display:grid;grid-template-columns:1fr 1.25fr;gap:clamp(24px,5vw,72px);margin-bottom:clamp(28px,4vw,48px);align-items:end}
+.head > *{min-width:0}
+.head h2{font-size:clamp(36px,5vw,60px)}
+.head p{color:var(--muted);max-width:52ch}
+.head .eyebrow{margin-bottom:12px}
+
+.split{display:grid;grid-template-columns:1fr 1.25fr;gap:clamp(24px,5vw,72px);align-items:center}
+.split > div{display:flex;flex-direction:column;gap:18px;min-width:0}
+.split h2{font-size:clamp(36px,5vw,60px)}
+.split p{max-width:48ch}
+.credit{font-size:14px;color:var(--muted);padding-top:14px;border-top:1px solid var(--ink);max-width:48ch}
+
+.band{background:var(--vinho);color:var(--on-dark);margin-inline:calc(-1*var(--gut));padding:0}
+.band .in{display:grid;grid-template-columns:1fr 1.2fr;align-items:stretch;max-width:1276px;margin-inline:auto}
+.band figure{margin:0}
+.band figure img{width:100%;height:100%;min-height:360px;object-fit:cover}
+.band .txt{padding:clamp(40px,6vw,88px) var(--gut);display:flex;flex-direction:column;gap:18px;justify-content:center;min-width:0}
+.band .eyebrow{color:var(--ipe)}
+.band h2{font-size:clamp(36px,5vw,64px);color:#fff}
+.band p{max-width:50ch;color:var(--on-dark)}
+.band .final{margin-top:6px;padding-top:16px;border-top:1px solid rgba(246,233,225,.3);font-weight:600;color:#fff}
+
+.grid{display:grid;gap:12px}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g3{grid-template-columns:repeat(3,1fr)}
+.grid figure{margin:0;min-width:0}
+.grid button{all:unset;cursor:zoom-in;display:block;overflow:hidden;border-radius:2px;width:100%}
+.grid button:focus-visible{outline:2px solid var(--vinho);outline-offset:3px}
+.grid img{width:100%;object-fit:cover;transition:transform .6s ease}
+.g2 img{aspect-ratio:1/1}
+.g3 img{aspect-ratio:3/2}
+.grid button:hover img{transform:scale(1.03)}
+figcaption{font-size:13px;color:var(--muted);margin-top:8px}
+
+.fachada{margin:0}
+.fachada button{all:unset;cursor:zoom-in;display:block;width:100%;overflow:hidden;border-radius:2px}
+.fachada img{width:100%;aspect-ratio:16/10;object-fit:cover}
+
+.quote{background:var(--vinho);margin-inline:calc(-1*var(--gut));padding:clamp(64px,10vw,140px) var(--gut)}
+.quote p{max-width:1180px;margin-inline:auto;font-family:var(--display);font-weight:700;font-size:clamp(30px,4.6vw,60px);line-height:1.08;letter-spacing:-.02em;color:#fff;text-wrap:balance}
+.quote p span{color:var(--ipe)}
+
+.ficha{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin:0}
+.ficha div{background:var(--surface);padding:24px 20px;min-width:0}
+.ficha dt{font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.ficha dd{margin:6px 0 0;font-family:var(--display);font-weight:700;font-size:clamp(22px,2.6vw,30px);line-height:1.1;letter-spacing:-.01em}
+.pecas{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+
+footer{padding-block:40px 56px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:14px;color:var(--muted)}
+
+.lb{position:fixed;inset:0;background:rgba(30,6,12,.95);display:grid;place-items:center;z-index:10;padding:env(safe-area-inset-top,0px) 16px env(safe-area-inset-bottom,0px)}
+.lb[hidden]{display:none}
+.lb img{max-height:88vh;max-width:min(92vw,1100px);object-fit:contain}
+.lb button{all:unset;cursor:pointer;position:absolute;color:#fff;font:300 36px/1 var(--sans);padding:16px;opacity:.8}
+.lb button:hover,.lb button:focus-visible{opacity:1}
+.lb .x{top:calc(env(safe-area-inset-top,0px) + 8px);right:8px;font-size:30px}
+.lb .prev{left:4px;top:50%;transform:translateY(-50%)}
+.lb .next{right:4px;top:50%;transform:translateY(-50%)}
+
+@media (max-width:820px){
+  .hero,.head,.split,.band .in{grid-template-columns:1fr}
+  .hero figure{order:-1}
+  .ficha{grid-template-columns:repeat(2,1fr)}
+  .g3{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:480px){.g2{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+
+<div class="wrap">
+  <header class="top">
+    <span class="brand">Brasil a Gosto <span>· Ipê-amarelo</span></span>
+    <span class="tag">Conceito visual</span>
+  </header>
+
+  <div class="hero">
+    <div>
+      <p class="eyebrow">Conceito visual · Restaurante</p>
+      <h1>A árvore símbolo do Brasil é o <em>ipê-amarelo</em></h1>
+      <p class="lead">O ipê-amarelo é considerado um dos símbolos da identidade brasileira. Sua floração acontece entre julho e setembro, tendo geralmente seu auge em agosto, período em que suas flores amarelas transformam a paisagem e remetem às cores da nossa bandeira.</p>
+      <div class="chips">
+        <span class="chip">Ilustração digital</span>
+        <span class="chip">Identidade visual</span>
+        <span class="chip">Padrões</span>
+        <span class="chip">Aplicações</span>
+      </div>
+    </div>
+    <figure><picture><source type="image/webp" srcset="img/ipe-capa-640.webp 640w, img/ipe-capa.webp 919w" sizes="(max-width: 760px) 100vw, 1200px"><img decoding="async" src="img/ipe-capa.jpg" alt="Galhos vermelhos do ipê com cachos de flores amarelas" fetchpriority="high"></picture></figure>
+  </div>
+
+  <div class="bleed"><picture><source type="image/webp" srcset="img/ipe-galhos-v2-640.webp 640w, img/ipe-galhos-v2-1280.webp 1280w, img/ipe-galhos-v2.webp 1800w" sizes="(max-width: 760px) 100vw, 1200px"><img decoding="async" src="img/ipe-galhos-v2.jpg" alt="Detalhe ampliado da ilustração: galhos vermelhos e flores amarelas e laranja" loading="lazy"></picture></div>
+
+  <section id="ilustracao">
+    <div class="split">
+      <div>
+        <p class="eyebrow">A ilustração</p>
+        <h2>Ipê-amarelo</h2>
+        <p>Eu criei a ilustração digital da árvore ipê-amarelo, cheia de detalhes e flores. A partir dela, a diretora de arte Regina Yuki criou as peças gráficas do restaurante.</p>
+        <p class="credit">Ilustração: Ingrid Brito · Direção de arte: Regina Yuki</p>
+      </div>
+      <picture><source type="image/webp" srcset="img/ipe-ilustracao-v2-640.webp 640w, img/ipe-ilustracao-v2-1280.webp 1280w, img/ipe-ilustracao-v2.webp 1800w" sizes="(max-width: 760px) 100vw, 1200px"><img decoding="async" width="1800" height="1118" src="img/ipe-ilustracao-v2.jpg" alt="Ilustração completa da árvore ipê com tronco vermelho e copa florida" loading="lazy"></picture>
+    </div>
+  </section>
+
+  <section class="band" id="premissa">
+    <div class="in">
+      <figure><picture><source type="image/webp" srcset="img/ipe-laranja-640.webp 640w, img/ipe-laranja.webp 1333w" sizes="(max-width: 760px) 100vw, 1200px"><img decoding="async" src="img/ipe-laranja.jpg" alt="Flores de ipê amarelas e brancas sobre fundo laranja" loading="lazy"></picture></figure>
+      <div class="txt">
+        <p class="eyebrow">A premissa</p>
+        <h2>Um olhar para o Brasil</h2>
+        <p>O Brasil a Gosto, comandado pela chef Ana Luiza Trajano, percorreu o país adentro em busca da cultura e dos sabores regionais. Elaborou pratos tão rústicos quanto requintados, usando do pirarucu à tartaruga, do biju ao purê de mandioquinha.</p>
+        <p class="final">O conceito visual do restaurante foi criado a partir dessa premissa.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="detalhes">
+    <div class="head">
+      <div><p class="eyebrow">Detalhes da ilustração</p><h2>Tronco e flores</h2></div>
+      <p>O tronco em vermelho e as flores em amarelo, laranja e branco, desenhadas uma a uma.</p>
+    </div>
+    <div class="grid g2" data-group>
+      <figure><button data-src="img/tronco.jpg" aria-label="Ampliar: Tronco"><picture><source type="image/webp" srcset="img/tronco-640.webp 640w, img/tronco.webp 1387w" sizes="(max-width: 760px) 100vw, 1200px"><img decoding="async" src="img/tronco.jpg" alt="Tronco e galhos vermelhos da ilustração" loading="lazy"></picture></button><figcaption>Tronco</figcaption></figure>
+      <figure><button data-src="img/flores-branco.jpg" aria-label="Ampliar: Flores sobre branco"><picture><source type="image/webp" srcset="img/flores-branco-640.webp 640w, img/flores-branco-1280.webp 1280w, img/flores-branco.webp 1800w" sizes="(max-width: 760px) 100vw, 1200px"><img decoding="async" src="img/flores-branco.jpg" alt="Flores de ipê sobre fundo branco" loading="lazy"></picture></button><figcaption>Flores sobre branco</figcaption></figure>
+    </div>
+  </section>
+
+  <section id="padroes">
+    <div class="head">
+      <div><p class="eyebrow">Padrões</p><h2>Da árvore ao padrão</h2></div>
+      <p>A ilustração virou superfície: fundos laranja, vinho e vermelho para as peças do restaurante.</p>
+    </div>
+    <div class="grid g3" data-group>
+      <figure><button data-src="img/padrao-laranja.jpg" aria-label="Ampliar: Padrão laranja"><picture><source type="image/webp" srcset="img/padrao-laranja-640.webp 640w, img/padrao-laranja-1280.webp 1280w, img/padrao-laranja.webp 1800w" sizes="(max-width: 760px) 100vw, 1200px"><img decoding="async" src="img/padrao-laranja.jpg" alt="Padrão de flores de ipê sobre laranja" loading="lazy"></picture></button><figcaption>Padrão laranja</figcaption></figure>
+      <figure><button data-src="img/arvore-vinho.jpg" aria-label="Ampliar: Árvore sobre vinho"><picture><source type="image/webp" srcset="img/arvore-vinho.webp 298w"><img decoding="async" src="img/arvore-vinho.jpg" alt="Copa florida sobre fundo vinho" loading="lazy"></picture></button><figcaption>Árvore sobre vinho</figcaption></figure>
+      <figure><button data-src="img/padrao-vermelho.jpg" aria-label="Ampliar: Padrão vermelho"><picture><source type="image/webp" srcset="img/padrao-vermelho.webp 300w"><img decoding="async" src="img/padrao-vermelho.jpg" alt="Padrão denso de flores sobre vermelho" loading="lazy"></picture></button><figcaption>Padrão vermelho</figcaption></figure>
+    </div>
+  </section>
+
+  <section id="fachada">
+    <div class="head">
+      <div><p class="eyebrow">Fachada</p><h2>A árvore na fachada</h2></div>
+      <p>A ilustração aplicada na parede do pátio do restaurante, com as flores em relevo dourado.</p>
+    </div>
+    <figure class="fachada" data-group><button data-src="img/fachada.jpg" aria-label="Ampliar: Fachada"><picture><source type="image/webp" srcset="img/fachada-640.webp 640w, img/fachada.webp 750w" sizes="(max-width: 760px) 100vw, 1200px"><img decoding="async" src="img/fachada.jpg" alt="Parede do pátio do restaurante com a árvore ipê aplicada e mesas coloridas" loading="lazy"></picture></button><figcaption>Fachada · a árvore aplicada na parede do pátio</figcaption></figure>
+  </section>
+
+  <section id="aplicacoes">
+    <div class="head">
+      <div><p class="eyebrow">Aplicações</p><h2>Por todo o restaurante</h2></div>
+      <p>Ao todo, foram criadas desde fachadas, marmitas e porta-copos até detalhes em aventais, botons e caixinhas de fósforo.</p>
+    </div>
+    <div class="grid g3" data-group>
+      <figure><button data-src="img/marmitas.jpg" aria-label="Ampliar: Marmitas"><picture><source type="image/webp" srcset="img/marmitas-640.webp 640w, img/marmitas.webp 750w" sizes="(max-width: 760px) 100vw, 1200px"><img decoding="async" src="img/marmitas.jpg" alt="Marmitas de vidro com tampas ilustradas" loading="lazy"></picture></button><figcaption>Marmitas</figcaption></figure>
+      <figure><button data-src="img/porta-copos.jpg" aria-label="Ampliar: Porta-copos"><picture><source type="image/webp" srcset="img/porta-copos-640.webp 640w, img/porta-copos.webp 1000w" sizes="(max-width: 760px) 100vw, 1200px"><img decoding="async" src="img/porta-copos.jpg" alt="Porta-copos do Boteco Brasil a Gosto sob um drinque" loading="lazy"></picture></button><figcaption>Porta-copos</figcaption></figure>
+      <figure><button data-src="img/aventais.jpg" aria-label="Ampliar: Aventais"><picture><source type="image/webp" srcset="img/aventais.webp 500w"><img decoding="async" src="img/aventais.jpg" alt="Avental vinho com flores de ipê bordadas" loading="lazy"></picture></button><figcaption>Aventais</figcaption></figure>
+      <figure><button data-src="img/botons.jpg" aria-label="Ampliar: Botons"><picture><source type="image/webp" srcset="img/botons-640.webp 640w, img/botons.webp 1000w" sizes="(max-width: 760px) 100vw, 1200px"><img decoding="async" src="img/botons.jpg" alt="Boton vermelho com flores de ipê" loading="lazy"></picture></button><figcaption>Botons</figcaption></figure>
+      <figure><button data-src="img/fosforos.jpg" aria-label="Ampliar: Caixinhas de fósforo"><picture><source type="image/webp" srcset="img/fosforos-640.webp 640w, img/fosforos.webp 1000w" sizes="(max-width: 760px) 100vw, 1200px"><img decoding="async" src="img/fosforos.jpg" alt="Caixinhas de fósforo com a marca Brasil a Gosto" loading="lazy"></picture></button><figcaption>Caixinhas de fósforo</figcaption></figure>
+      <figure><button data-src="img/cardapio.jpg" aria-label="Ampliar: Cardápio e carta"><picture><source type="image/webp" srcset="img/cardapio-640.webp 640w, img/cardapio.webp 750w" sizes="(max-width: 760px) 100vw, 1200px"><img decoding="async" src="img/cardapio.jpg" alt="Cardápio laranja com a ilustração do ipê" loading="lazy"></picture></button><figcaption>Cardápio e carta</figcaption></figure>
+    </div>
+  </section>
+
+  <div class="quote">
+    <p>As sementes foram espalhadas por todo o espaço, ressaltando a <span>beleza</span> e os <span>sabores brasileiros</span>.</p>
+  </div>
+
+  <section id="ficha">
+    <div class="head">
+      <div><p class="eyebrow">Ficha técnica</p><h2>Créditos</h2></div>
+      <p>Projeto de conceito visual para o restaurante Brasil a Gosto, em São Paulo.</p>
+    </div>
+    <dl class="ficha">
+      <div><dt>Cliente</dt><dd>Brasil a Gosto</dd></div>
+      <div><dt>Chef</dt><dd>Ana Luiza Trajano</dd></div>
+      <div><dt>Ilustração</dt><dd>Ingrid Brito</dd></div>
+      <div><dt>Direção de arte</dt><dd>Regina Yuki</dd></div>
+    </dl>
+    <div class="pecas">
+      <span class="chip">Fachada</span><span class="chip">Marmitas</span><span class="chip">Porta-copos</span><span class="chip">Aventais</span><span class="chip">Botons</span><span class="chip">Caixinhas de fósforo</span><span class="chip">Cardápio e carta</span>
+    </div>
+  </section>
+
+  <footer>
+    <span>Brasil a Gosto · Conceito visual Ipê-amarelo</span>
+    <span>Ilustração: Ingrid Brito</span>
+  </footer>
+</div>
+
+<div class="lb" hidden role="dialog" aria-modal="true" aria-label="Imagem ampliada">
+  <img alt="">
+  <button class="prev" aria-label="Imagem anterior">‹</button>
+  <button class="next" aria-label="Próxima imagem">›</button>
+  <button class="x" aria-label="Fechar">×</button>
+</div>
+
+<script>
+(()=>{
+  const btns=[...document.querySelectorAll('[data-group] button')];
+  const lb=document.querySelector('.lb'), img=lb.querySelector('img');
+  let i=0, last=null;
+  const show=n=>{i=(n+btns.length)%btns.length;img.src=btns[i].dataset.src;img.alt=btns[i].querySelector('img').alt;};
+  btns.forEach((b,n)=>b.addEventListener('click',()=>{last=b;show(n);lb.hidden=false;lb.querySelector('.x').focus();}));
+  const close=()=>{lb.hidden=true;last&&last.focus();};
+  lb.querySelector('.x').onclick=close;
+  lb.querySelector('.prev').onclick=e=>{e.stopPropagation();show(i-1)};
+  lb.querySelector('.next').onclick=e=>{e.stopPropagation();show(i+1)};
+  lb.addEventListener('click',e=>{if(e.target===lb)close();});
+  document.addEventListener('keydown',e=>{if(lb.hidden)return;if(e.key==='Escape')close();if(e.key==='ArrowLeft')show(i-1);if(e.key==='ArrowRight')show(i+1);});
+})();
+</script>
+
+<script src="../../js/projeto.js" defer></script>
+</body></html>

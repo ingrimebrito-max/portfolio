@@ -1,0 +1,383 @@
+<!doctype html><html lang="pt-BR"><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#faf9f5;color:#30302F}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>azulzinha · Você pode muito mais</title>
+<meta name="description" content="Campanha de posicionamento da maquininha da CAIXA, com varejistas reais no centro das imagens. Internet, rádio e mídia exterior.">
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="../../img/logo/apple-touch-icon.png">
+<link rel="stylesheet" href="../../css/projeto.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600;700;800&display=swap">
+<style>
+/* Layout: portfólio em rolagem, mesmo formato de Julho Neon e Brasil a Gosto — texto à esquerda, imagem à direita, faixas azuis em tela cheia. Visual único (claro), cores da campanha. */
+:root{
+  color-scheme:light;
+  --bg:#F2F4F8; --surface:#FFFFFF; --ink:#0E1F3A; --muted:#4F5B70; --line:#D9DFE8;
+  --azul:#005CA9; --azul-esc:#003F78; --laranja:#F39A2E; --laranja-esc:#B35A00; --cinza:#E6E8EC; --on-dark:#E6F0FA;
+  --display:"Jost",system-ui,sans-serif;
+  --sans:"Jost",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --gut:clamp(16px,4vw,48px);
+}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.65 var(--sans);-webkit-font-smoothing:antialiased;padding-inline:var(--gut);margin:0}
+.wrap{max-width:1180px;margin-inline:auto}
+img,video{display:block;max-width:100%;height:auto}
+h1,h2{font-family:var(--display);font-weight:300;line-height:1.04;letter-spacing:-.02em;text-wrap:balance;margin:0}
+h1 b,h2 b{font-weight:700}
+p{margin:0}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+
+.top{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;padding-block:22px;border-bottom:1px solid var(--line)}
+.brand{font-family:var(--display);font-weight:700;font-size:clamp(20px,2.4vw,26px);letter-spacing:-.01em}
+.brand span{color:var(--muted);font-weight:400}
+.tag{font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;background:var(--laranja);color:var(--ink);padding:7px 14px;border-radius:999px}
+
+.hero-band{background:var(--azul);color:#fff;margin-inline:calc(-1*var(--gut));padding:clamp(40px,6vw,80px) var(--gut);position:relative;overflow:hidden}
+.hero-band::before{content:"";position:absolute;top:0;left:0;width:clamp(120px,16vw,220px);height:clamp(70px,9vw,120px);background:var(--laranja);clip-path:polygon(0 0,100% 0,45% 100%,0 100%)}
+.hero{max-width:1180px;margin-inline:auto;display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(24px,5vw,72px);align-items:center;position:relative}
+.hero > div{display:flex;flex-direction:column;gap:22px;min-width:0}
+.hero .logo{width:min(320px,80%);margin-top:clamp(40px,5vw,56px)}
+.hero .eyebrow{color:var(--laranja)}
+.hero h1{font-size:clamp(40px,5.6vw,76px)}
+.hero p.lead{max-width:44ch;font-size:18px;color:var(--on-dark)}
+.hero figure{margin:0;min-width:0}
+.hero figure img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:62% 50%;border-radius:2px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font-size:13px;font-weight:500;padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink)}
+.hero .chip{background:transparent;border-color:rgba(255,255,255,.45);color:#fff}
+
+section{padding-block:clamp(48px,7vw,96px);border-top:1px solid var(--line)}
+.hero-band + section,.band + section,.quote + section,.kv-destaque + section,.azul + section{border-top:0}
+.ficha.creditos{background:rgba(255,255,255,.25);border-color:var(--azul)}
+.ficha.creditos div{background:var(--azul)}
+.ficha.creditos dt{color:var(--laranja)}
+.ficha.creditos dd{color:#fff}
+section.azul{background:var(--azul);color:#fff;margin-inline:calc(-1*var(--gut));padding-inline:var(--gut);border-top:0}
+section.azul > *{max-width:1180px;margin-inline:auto}
+section.azul .head{margin-bottom:clamp(28px,4vw,48px)}
+section.azul .eyebrow{color:var(--laranja)}
+section.azul .head p{color:var(--on-dark)}
+section.azul .kvs button:focus-visible,section.azul.kv-destaque button:focus-visible{outline-color:#fff}
+section.azul.kv-destaque button{box-shadow:0 24px 60px -30px rgba(0,0,0,.6)}
+.head{display:grid;grid-template-columns:1fr 1.25fr;gap:clamp(24px,5vw,72px);margin-bottom:clamp(28px,4vw,48px);align-items:end}
+.head > *{min-width:0}
+.head h2{font-size:clamp(36px,5vw,60px)}
+.head p{color:var(--muted);max-width:52ch}
+.head .eyebrow{margin-bottom:12px}
+
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+.trio div{background:var(--surface);padding:clamp(24px,3vw,40px);display:flex;flex-direction:column;gap:14px;min-width:0}
+.trio p.big{font-family:var(--display);font-weight:400;font-size:clamp(20px,2.1vw,25px);line-height:1.3}
+.trio p.big b{font-weight:700;color:var(--azul)}
+.pill{align-self:flex-start;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#fff;padding:6px 12px;background:var(--azul)}
+.pill.or{background:var(--laranja);color:var(--ink)}
+
+.band{background:var(--azul);color:var(--on-dark);margin-inline:calc(-1*var(--gut));padding:clamp(56px,8vw,112px) var(--gut)}
+.band .in{max-width:1180px;margin-inline:auto;display:grid;grid-template-columns:1fr 1.25fr;gap:clamp(24px,5vw,72px);align-items:start}
+.band .in > *{min-width:0}
+.band .eyebrow{color:var(--laranja)}
+.band .num{font-family:var(--display);font-weight:700;font-size:clamp(72px,11vw,150px);line-height:.95;color:#fff;margin-top:14px;letter-spacing:-.03em}
+.band .num-sub{font-size:20px;color:#fff;margin-top:10px}
+.band .pts{display:grid;grid-template-columns:repeat(2,1fr);gap:24px 32px}
+.band .pts p{padding-top:14px;border-top:1px solid rgba(230,240,250,.4)}
+.band .pts p.full{grid-column:1/-1;border-top-color:var(--laranja);color:#fff;font-weight:500}
+
+.cenas{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.cenas figure{margin:0;min-width:0;position:relative}
+.cenas img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:2px}
+.cenas .num-tag{position:absolute;top:12px;left:12px;background:var(--laranja);color:var(--ink);font-size:13px;font-weight:500;padding:5px 12px;border-radius:999px}
+
+.ficha{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin:0}
+.ficha div{background:var(--surface);padding:24px 20px;min-width:0}
+.ficha dt{font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.ficha dd{margin:6px 0 0;font-family:var(--display);font-weight:600;font-size:clamp(22px,2.6vw,30px);line-height:1.1;letter-spacing:-.01em}
+.stats dd{font-size:clamp(40px,5vw,64px);font-weight:700;color:var(--azul)}
+.stats{margin-top:clamp(28px,4vw,48px)}
+
+.gal{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:auto auto;gap:12px}
+.gal figure{margin:0;min-width:0}
+.gal figure.main{grid-row:1/3}
+.gal img{width:100%;height:100%;object-fit:cover}
+.gal figure:not(.main) img{aspect-ratio:439/405}
+.gal figure.main button,.gal figure.main img{height:100%}
+.cena + .cena{margin-top:clamp(40px,6vw,72px)}
+.cena h3{font-family:var(--display);font-weight:300;font-size:clamp(28px,3.4vw,44px);letter-spacing:-.01em;margin:0 0 18px;display:flex;align-items:baseline;gap:16px}
+.cena h3 span{font-size:14px;font-weight:500;letter-spacing:.14em;color:var(--muted)}
+.gal button,.kvs button{all:unset;cursor:zoom-in;display:block;overflow:hidden;border-radius:2px;width:100%}
+.gal button:focus-visible,.kvs button:focus-visible{outline:2px solid var(--azul);outline-offset:3px}
+.gal img{transition:transform .6s ease}
+.gal button:hover img{transform:scale(1.03)}
+figcaption{font-size:13px;color:var(--muted);margin-top:8px}
+
+.quote{background:var(--azul);margin-inline:calc(-1*var(--gut));padding:clamp(64px,10vw,140px) var(--gut);position:relative;overflow:hidden}
+.quote::before{content:"";position:absolute;top:0;left:0;width:clamp(140px,20vw,300px);height:clamp(80px,12vw,180px);background:var(--laranja);clip-path:polygon(0 0,100% 0,40% 100%,0 100%)}
+.quote::after{content:"";position:absolute;bottom:0;right:0;width:clamp(80px,10vw,140px);height:clamp(80px,10vw,140px);background:var(--cinza);clip-path:polygon(45% 0,100% 0,100% 100%,0 100%)}
+.quote .in{max-width:1180px;margin-inline:auto;padding-top:clamp(56px,9vw,150px);display:flex;flex-direction:column;gap:20px;position:relative}
+.quote .eyebrow{color:var(--laranja)}
+.quote blockquote{margin:0;font-family:var(--display);font-weight:300;font-size:clamp(32px,5vw,68px);line-height:1.08;letter-spacing:-.02em;color:#fff;text-wrap:balance}
+.quote blockquote b{font-weight:700}
+
+.proposito{display:flex;flex-direction:column;gap:22px;max-width:62ch}
+.proposito p{font-size:clamp(19px,2vw,23px);line-height:1.5;font-weight:300}
+.proposito b{font-weight:700;color:var(--azul)}
+.assina{margin-top:clamp(20px,3vw,32px);padding-top:18px;border-top:2px solid var(--laranja);font-family:var(--display);font-weight:700;font-size:clamp(24px,3vw,34px);color:var(--azul);letter-spacing:-.015em}
+
+.kv-destaque{border-top:0}
+.kv-head{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:12px 32px;margin-bottom:clamp(20px,3vw,32px)}
+.kv-head h2{font-size:clamp(30px,4vw,52px)}
+.kv-destaque figure{margin:0}
+.kv-destaque button{all:unset;cursor:zoom-in;display:block;overflow:hidden;border-radius:2px;width:100%;box-shadow:0 24px 60px -30px rgba(0,40,90,.55)}
+.kv-destaque button:focus-visible{outline:2px solid var(--azul);outline-offset:3px}
+.kv-destaque img{width:100%;height:auto;transition:transform .6s ease}
+.kv-destaque button:hover img{transform:scale(1.015)}
+.quote .prop{font-size:clamp(18px,2vw,22px);font-weight:300;color:var(--on-dark);max-width:48ch;padding-top:18px;border-top:2px solid var(--laranja)}
+.quote .prop b{font-weight:600;color:#fff}
+section.azul figcaption{color:var(--on-dark)}
+.kvs{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:start}
+.kvs .side{display:flex;flex-direction:column;gap:12px;min-width:0}
+.kvs figure{margin:0;min-width:0}
+.kvs img{width:100%;height:auto}
+
+.dooh-h{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;align-items:start}
+.dooh-h2{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:12px;align-items:start}
+.dooh-v{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;align-items:start}
+.dooh figure{margin:0;min-width:0}
+.dooh video{width:100%;height:auto;border-radius:2px;background:var(--azul)}
+.sub{font-family:var(--display);font-weight:500;font-size:14px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin:clamp(32px,5vw,56px) 0 16px}
+.head + .sub{margin-top:0}
+
+footer{padding-block:40px 56px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:14px;color:var(--muted)}
+
+.lb{position:fixed;inset:0;background:rgba(4,18,40,.95);display:grid;place-items:center;z-index:10;padding:env(safe-area-inset-top,0px) 16px env(safe-area-inset-bottom,0px)}
+.lb[hidden]{display:none}
+.lb img{max-height:88vh;max-width:min(92vw,1200px);object-fit:contain}
+.lb button{all:unset;cursor:pointer;position:absolute;color:#fff;font:300 36px/1 var(--sans);padding:16px;opacity:.8}
+.lb button:hover,.lb button:focus-visible{opacity:1}
+.lb .x{top:calc(env(safe-area-inset-top,0px) + 8px);right:8px;font-size:30px}
+.lb .prev{left:4px;top:50%;transform:translateY(-50%)}
+.lb .next{right:4px;top:50%;transform:translateY(-50%)}
+
+@media (max-width:820px){
+  .hero,.head,.band .in,.kvs{grid-template-columns:1fr}
+  .hero figure{order:-1}
+  .hero .logo{margin-top:0}
+  .trio,.band .pts{grid-template-columns:1fr}
+  .ficha{grid-template-columns:repeat(2,1fr)}
+  .cenas,.dooh-v{grid-template-columns:repeat(2,1fr)}
+  .dooh-h,.dooh-h2{grid-template-columns:1fr}
+  .gal{grid-template-columns:1fr 1fr}
+  .gal figure.main{grid-row:auto;grid-column:1/-1}
+  .gal figure.main img{aspect-ratio:877/838}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+
+<div class="wrap">
+  <header class="top">
+    <span class="brand">azulzinha <span>· A maquininha da CAIXA</span></span>
+    <span class="tag">Campanha de posicionamento</span>
+  </header>
+
+  <div class="hero-band">
+    <div class="hero">
+      <div>
+        <picture><source type="image/webp" srcset="img/logo-640.webp 640w, img/logo.webp 1263w" sizes="(max-width: 760px) 100vw, 1200px"><img decoding="async" class="logo" src="img/logo.png" alt="azulzinha — A maquininha da CAIXA"></picture>
+        <p class="eyebrow">Mídia on e offline · CAIXA Cartões</p>
+        <h1>Com azulzinha você pode <b>muito mais.</b></h1>
+        <p class="lead">Campanha de posicionamento da maquininha da CAIXA: tecnologia humanizada, com varejistas brasileiros reais no centro de cada imagem.</p>
+        <div class="chips">
+          <span class="chip">Digital</span>
+          <span class="chip">Social Media</span>
+          <span class="chip">Publicidade</span>
+          <span class="chip">Varejo</span>
+          <span class="chip">Posicionamento de Marca</span>
+        </div>
+      </div>
+      <figure><img src="img/hero.jpg" alt="Maquininha azulzinha smart com pagamento aprovado, cartão CAIXA inserido" fetchpriority="high"></figure>
+    </div>
+  </div>
+
+  <section id="caso">
+    <div class="head">
+      <div><p class="eyebrow">O caso</p><h2>Cenário, desafio e <b>solução</b></h2></div>
+      <p>O ponto de partida da campanha.</p>
+    </div>
+    <div class="trio">
+      <div><span class="pill">Cenário</span><p class="big"><b>A azulzinha</b> precisava fortalecer sua conexão com a <b>CAIXA</b>, posicionando-se como a ferramenta definitiva de transformação para o <b>varejista brasileiro.</b></p></div>
+      <div><span class="pill">Desafio</span><p class="big"><b>Humanizar a tecnologia</b> e criar uma jornada de comunicação multidisciplinar que acompanhasse o usuário desde o conhecimento da marca até a <b>conversão real.</b></p></div>
+      <div><span class="pill or">Solução</span><p class="big">Com o slogan “<b>Com azulzinha você pode muito mais</b>”, utilizamos um mix de internet, rádio e mídia exterior.</p></div>
+    </div>
+  </section>
+
+  <section class="band" id="resultado">
+    <div class="in">
+      <div>
+        <p class="eyebrow">Resultado</p>
+        <p class="num">99,3%</p>
+        <p class="num-sub">do público-alvo alcançado</p>
+      </div>
+      <div class="pts">
+        <p><b>Internet</b><br>Digital e social media acompanhando a jornada até a conversão.</p>
+        <p><b>Rádio</b><br>Presença de marca no dia a dia do varejista.</p>
+        <p><b>Mídia exterior</b><br>Doohs em formatos horizontais e verticais.</p>
+        <p><b>Varejo</b><br>Peças sazonais, como o Dia das Mães, e por segmento.</p>
+        <p class="full">Uma única linha criativa, “você pode muito mais”, costurando todos os meios.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="shooting">
+    <div class="head">
+      <div><p class="eyebrow">O shooting</p><h2>Quatro cenários <b>reais</b> de venda.</h2></div>
+      <p>Fotografados para a campanha da maquininha azulzinha: construção, mercado, restaurante e vestuário.</p>
+    </div>
+    <div class="cenas">
+      <figure><img src="img/cena-construcao.jpg" alt="Vendedor de loja de material de construção recebendo pagamento de cliente com a azulzinha" loading="lazy"><span class="num-tag">01 · Construção</span></figure>
+      <figure><img src="img/cena-mercado.jpg" alt="Atendente de mercado sorrindo e segurando a maquininha" loading="lazy"><span class="num-tag">02 · Mercado</span></figure>
+      <figure><img src="img/cena-restaurante.jpg" alt="Pagamento por aproximação com cartão na azulzinha smart em restaurante" loading="lazy"><span class="num-tag">03 · Restaurante</span></figure>
+      <figure><img src="img/cena-vestuario.jpg" alt="Pagamento com relógio inteligente na maquininha em loja de roupas" loading="lazy"><span class="num-tag">04 · Vestuário</span></figure>
+    </div>
+    <dl class="ficha stats">
+      <div><dt>Fotos finais</dt><dd>20+</dd></div>
+      <div><dt>Vídeos</dt><dd>12</dd></div>
+      <div><dt>Cenários</dt><dd>04</dd></div>
+      <div><dt>Maquininhas</dt><dd>05</dd></div>
+    </dl>
+  </section>
+
+  <section id="cenarios" data-group>
+    <div class="cena">
+      <h3>Material de construção <span>01 / 04</span></h3>
+      <div class="gal">
+        <figure class="main"><button data-src="img/construcao-1.jpg" aria-label="Ampliar: pagamento por aproximação com celular"><img src="img/construcao-1.jpg" alt="Pagamento por aproximação com celular na maquininha azulzinha" loading="lazy"></button></figure>
+        <figure><button data-src="img/construcao-2.jpg" aria-label="Ampliar: atendimento no balcão"><img src="img/construcao-2.jpg" alt="Vendedor atende cliente no balcão da loja de construção" loading="lazy"></button></figure>
+        <figure><button data-src="img/construcao-4.jpg" aria-label="Ampliar: vendedor com a maquininha"><img src="img/construcao-4.jpg" alt="Vendedor sorrindo e mostrando a maquininha" loading="lazy"></button></figure>
+        <figure><button data-src="img/construcao-3.jpg" aria-label="Ampliar: cartão na maquininha"><img src="img/construcao-3.jpg" alt="Cliente insere o cartão na maquininha" loading="lazy"></button></figure>
+        <figure><button data-src="img/construcao-5.jpg" aria-label="Ampliar: cliente pagando"><img src="img/construcao-5.jpg" alt="Cliente paga com cartão enquanto o vendedor segura a maquininha" loading="lazy"></button></figure>
+      </div>
+    </div>
+    <div class="cena">
+      <h3>Mercado <span>02 / 04</span></h3>
+      <div class="gal">
+        <figure class="main"><button data-src="img/mercado-1.jpg" aria-label="Ampliar: atendente com a maquininha"><img src="img/mercado-1.jpg" alt="Atendente de mercado sorrindo com a maquininha na mão" loading="lazy"></button></figure>
+        <figure><button data-src="img/mercado-2.jpg" aria-label="Ampliar: caixa do mercado"><img src="img/mercado-2.jpg" alt="Cliente paga no caixa do supermercado" loading="lazy"></button></figure>
+        <figure><button data-src="img/mercado-4.jpg" aria-label="Ampliar: pagamento com celular"><img src="img/mercado-4.jpg" alt="Pagamento com celular na maquininha do caixa" loading="lazy"></button></figure>
+        <figure><button data-src="img/mercado-3.jpg" aria-label="Ampliar: pagamento por aproximação"><img src="img/mercado-3.jpg" alt="Cliente aproxima o celular da maquininha no caixa" loading="lazy"></button></figure>
+        <figure><button data-src="img/mercado-5.jpg" aria-label="Ampliar: pagamento com relógio"><img src="img/mercado-5.jpg" alt="Pagamento com relógio inteligente no caixa" loading="lazy"></button></figure>
+      </div>
+    </div>
+    <div class="cena">
+      <h3>Restaurante <span>03 / 04</span></h3>
+      <div class="gal">
+        <figure class="main"><button data-src="img/restaurante-1.jpg" aria-label="Ampliar: pagamento na mesa"><img src="img/restaurante-1.jpg" alt="Garçonete leva a azulzinha smart até a mesa do cliente" loading="lazy"></button></figure>
+        <figure><button data-src="img/restaurante-2.jpg" aria-label="Ampliar: pagamento com relógio"><img src="img/restaurante-2.jpg" alt="Cliente paga com relógio inteligente no restaurante" loading="lazy"></button></figure>
+        <figure><button data-src="img/restaurante-4.jpg" aria-label="Ampliar: cartão por aproximação"><img src="img/restaurante-4.jpg" alt="Cartão aproximado da azulzinha smart" loading="lazy"></button></figure>
+        <figure><button data-src="img/restaurante-3.jpg" aria-label="Ampliar: pagamento aprovado"><img src="img/restaurante-3.jpg" alt="Tela de pagamento aprovado na azulzinha smart" loading="lazy"></button></figure>
+        <figure><button data-src="img/restaurante-5.jpg" aria-label="Ampliar: garçonete com a maquininha"><img src="img/restaurante-5.jpg" alt="Garçonete sorrindo com a azulzinha smart" loading="lazy"></button></figure>
+      </div>
+    </div>
+    <div class="cena">
+      <h3>Vestuário <span>04 / 04</span></h3>
+      <div class="gal">
+        <figure class="main"><button data-src="img/vestuario-1.jpg" aria-label="Ampliar: cartão por aproximação"><img src="img/vestuario-1.jpg" alt="Cartão CAIXA aproximado da maquininha azulzinha" loading="lazy"></button></figure>
+        <figure><button data-src="img/vestuario-2.jpg" aria-label="Ampliar: pagamento com celular"><img src="img/vestuario-2.jpg" alt="Cliente paga com celular no balcão da loja de roupas" loading="lazy"></button></figure>
+        <figure><button data-src="img/vestuario-4.jpg" aria-label="Ampliar: pagamento com relógio"><img src="img/vestuario-4.jpg" alt="Pagamento aprovado com relógio inteligente" loading="lazy"></button></figure>
+        <figure><button data-src="img/vestuario-3.jpg" aria-label="Ampliar: atendimento na loja"><img src="img/vestuario-3.jpg" alt="Vendedora recebe pagamento por relógio inteligente" loading="lazy"></button></figure>
+        <figure><button data-src="img/vestuario-5.jpg" aria-label="Ampliar: vendedora com a maquininha"><img src="img/vestuario-5.jpg" alt="Vendedora sorrindo com a maquininha na loja" loading="lazy"></button></figure>
+      </div>
+    </div>
+  </section>
+
+  <div class="quote">
+    <div class="in">
+      <p class="eyebrow">Linha criativa</p>
+      <blockquote>Tudo sempre começa com boas ideias. <b>Você pode muito mais.</b></blockquote>
+      <p class="prop"><b>azulzinha</b> empodera o empreendedor, porque <b>azulzinha</b> é da <b>CAIXA</b>.</p>
+    </div>
+  </div>
+
+  <section id="kv" class="kv-destaque azul">
+    <div class="kv-head">
+      <p class="eyebrow">Key visual</p>
+    </div>
+    <figure data-group><button data-src="img/kv-principal.jpg" aria-label="Ampliar: key visual Com azulzinha você pode muito mais"><picture><source type="image/webp" srcset="img/kv-principal-640.webp 640w, img/kv-principal-1280.webp 1280w, img/kv-principal.webp 1576w" sizes="(max-width: 760px) 100vw, 1200px"><img decoding="async" src="img/kv-principal.jpg" alt="Key visual: garçonete sorrindo com a azulzinha smart na mão, assinatura Com azulzinha você pode muito mais" loading="lazy"></picture></button></figure>
+  </section>
+
+  <section id="pecas" class="azul">
+    <div class="head">
+      <div><p class="eyebrow">Peças</p><h2>Um conceito, <b>vários varejos.</b></h2></div>
+    </div>
+    <div class="kvs" data-group>
+      <figure><button data-src="img/kv-restaurante.jpg" aria-label="Ampliar: peça Seu restaurante pode muito mais"><img src="img/kv-restaurante.jpg" alt="Peça: Seu restaurante pode muito mais, com lista de condições especiais da azulzinha" loading="lazy"></button><figcaption>Restaurante</figcaption></figure>
+      <figure><button data-src="img/kv-dia-das-maes.jpg" aria-label="Ampliar: peça Dia das Mães"><img src="img/kv-dia-das-maes.jpg" alt="Peça: Nesse Dia das Mães, sua loja pode muito mais" loading="lazy"></button><figcaption>Dia das Mães</figcaption></figure>
+    </div>
+  </section>
+
+  <section id="doohs" class="dooh">
+    <div class="head">
+      <div><p class="eyebrow">Mídia exterior</p><h2>Doohs</h2></div>
+      <p>Filmes curtos para telas digitais, em formatos horizontais e verticais, um para cada cenário do shooting.</p>
+    </div>
+    <p class="sub">Horizontais</p>
+    <div class="dooh-h">
+      <figure><video poster="video/h04-poster.jpg" src="video/h04.mp4" width="1280" height="720" data-autoplay muted loop playsinline controls preload="metadata" aria-label="Dooh horizontal: Material de construção"></video><figcaption>Material de construção</figcaption></figure>
+      <figure><video poster="video/h05-poster.jpg" src="video/h05.mp4" width="1280" height="720" data-autoplay muted loop playsinline controls preload="metadata" aria-label="Dooh horizontal: Mercado"></video><figcaption>Mercado</figcaption></figure>
+      <figure><video poster="video/h07-poster.jpg" src="video/h07.mp4" width="1280" height="720" data-autoplay muted loop playsinline controls preload="metadata" aria-label="Dooh horizontal: azulzinha smart"></video><figcaption>azulzinha smart</figcaption></figure>
+    </div>
+    <div class="dooh-h2">
+      <figure><video poster="video/h08-poster.jpg" src="video/h08.mp4" width="1024" height="768" data-autoplay muted loop playsinline controls preload="metadata" aria-label="Dooh 4:3: Vestuário"></video><figcaption>Vestuário · 4:3</figcaption></figure>
+      <figure><video poster="video/h09-poster.jpg" src="video/h09.mp4" width="1024" height="768" data-autoplay muted loop playsinline controls preload="metadata" aria-label="Dooh 4:3: Restaurante"></video><figcaption>Restaurante · 4:3</figcaption></figure>
+    </div>
+    <p class="sub">Verticais</p>
+    <div class="dooh-v">
+      <figure><video poster="video/v02-poster.jpg" src="video/v02.mp4" width="720" height="1234" data-autoplay muted loop playsinline controls preload="metadata" aria-label="Dooh vertical: Pix, Material de construção"></video><figcaption>Pix · Construção</figcaption></figure>
+      <figure><video poster="video/v03-poster.jpg" src="video/v03.mp4" width="720" height="1220" data-autoplay muted loop playsinline controls preload="metadata" aria-label="Dooh vertical: Mercado"></video><figcaption>Mercado</figcaption></figure>
+      <figure><video poster="video/v10-poster.jpg" src="video/v10.mp4" width="720" height="1280" data-autoplay muted loop playsinline controls preload="metadata" aria-label="Dooh vertical: Vestuário"></video><figcaption>Vestuário</figcaption></figure>
+      <figure><video poster="video/v11-poster.jpg" src="video/v11.mp4" width="720" height="1280" data-autoplay muted loop playsinline controls preload="metadata" aria-label="Dooh vertical: Restaurante"></video><figcaption>Restaurante</figcaption></figure>
+    </div>
+  </section>
+
+  <section id="ficha">
+    <div class="head">
+      <div><p class="eyebrow">Ficha técnica</p><h2>Créditos</h2></div>
+      <p>Campanha de posicionamento da azulzinha, a maquininha da CAIXA, em mídia on e offline.</p>
+    </div>
+    <dl class="ficha creditos">
+      <div><dt>Cliente</dt><dd>CAIXA Cartões</dd></div>
+      <div><dt>Produto</dt><dd>azulzinha</dd></div>
+      <div><dt>Assinatura</dt><dd>Você pode muito mais</dd></div>
+      <div><dt>Direção de arte e de fotografia</dt><dd>Ingrid Brito</dd></div>
+    </dl>
+    <div class="chips" style="margin-top:28px">
+      <span class="chip">Shooting em 4 cenários</span><span class="chip">Key visuals</span><span class="chip">Peças de varejo</span><span class="chip">Dia das Mães</span><span class="chip">Doohs</span><span class="chip">Internet</span><span class="chip">Rádio</span><span class="chip">Mídia exterior</span>
+    </div>
+  </section>
+
+</div>
+
+<div class="lb" hidden role="dialog" aria-modal="true" aria-label="Imagem ampliada">
+  <img alt="">
+  <button class="prev" aria-label="Imagem anterior">‹</button>
+  <button class="next" aria-label="Próxima imagem">›</button>
+  <button class="x" aria-label="Fechar">×</button>
+</div>
+
+<script>
+(()=>{
+  const btns=[...document.querySelectorAll('[data-group] button')];
+  const lb=document.querySelector('.lb'), img=lb.querySelector('img');
+  let i=0, last=null;
+  const show=n=>{i=(n+btns.length)%btns.length;img.src=btns[i].dataset.src;img.alt=btns[i].querySelector('img').alt;};
+  btns.forEach((b,n)=>b.addEventListener('click',()=>{last=b;show(n);lb.hidden=false;lb.querySelector('.x').focus();}));
+  const close=()=>{lb.hidden=true;last&&last.focus();};
+  lb.querySelector('.x').onclick=close;
+  lb.querySelector('.prev').onclick=e=>{e.stopPropagation();show(i-1)};
+  lb.querySelector('.next').onclick=e=>{e.stopPropagation();show(i+1)};
+  lb.addEventListener('click',e=>{if(e.target===lb)close();});
+  document.addEventListener('keydown',e=>{if(lb.hidden)return;if(e.key==='Escape')close();if(e.key==='ArrowLeft')show(i-1);if(e.key==='ArrowRight')show(i+1);});
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.querySelectorAll('video').forEach(v=>{v.muted=true;if(reduce){v.removeAttribute('autoplay');v.pause();}});
+})();
+</script>
+
+<script src="../../js/projeto.js" defer></script>
+</body></html>
