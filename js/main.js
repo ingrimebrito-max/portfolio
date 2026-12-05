@@ -357,10 +357,11 @@ document.querySelectorAll('[data-go]').forEach(function(el){
   function ok(d){
     var av = $('f-aviso');
     if (!d.nome || !d.msg){ av.textContent = 'Preencha o nome e a mensagem.'; return false; }
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(d.email)){ av.textContent = 'Confira o e-mail.'; return false; }
+    // e-mail é opcional: só confere o formato se a pessoa preencher
+    if (d.email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(d.email)){ av.textContent = 'Confira o e-mail.'; return false; }
     av.textContent = ''; return true;
   }
-  function texto(d){ return 'Nome: ' + d.nome + '\nE-mail: ' + d.email + (d.foco ? '\nFoco: ' + d.foco : '') + '\n\n' + d.msg; }
+  function texto(d){ return 'Nome: ' + d.nome + (d.email ? '\nE-mail: ' + d.email : '') + (d.foco ? '\nFoco: ' + d.foco : '') + '\n\n' + d.msg; }
   /*
     FORMULÁRIO — hoje o botão "Enviar por e-mail" abre o programa de e-mail
     da pessoa já preenchido (mailto). Para receber as mensagens direto,
